@@ -4,6 +4,9 @@ import numpy as np
 import matplotlib.pyplot as plt
 import matplotlib.font_manager as fm
 
+plt.rcParams['font.sans-serif'] = ['SimHei', 'Microsoft YaHei', 'SimSun', 'KaiTi', 'Arial Unicode MS']
+plt.rcParams['axes.unicode_minus'] = False
+
 def generate_virtual_data():
     classes = ['高一(1)班', '高一(2)班', '高一(3)班']
     num_students_per_class = [18, 17, 15]
